@@ -2,7 +2,7 @@
 
 Final-year Statistics student at Universitas Brawijaya, working in data analytics and data science. I've spent 2026 inside Astra Group's financial services business, first in credit operations and then as a Data Scientist Intern, and on the side I'm learning data engineering.
 
-I like quesations that end in a decision someone can act on: which customers to call first, when to run a promo, which product categories carry the revenue.
+I like questions that end in a decision someone can act on: which customers to call first, when to run a promo, which product categories carry the revenue.
 
 ## Experience
 
