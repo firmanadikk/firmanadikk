@@ -1,8 +1,19 @@
 # Hi, I'm Firman 👋
 
-Statistics student at Universitas Brawijaya (2023–present), working toward a Data Analyst role and picking up data engineering along the way. Right now I'm a Project Operation Intern at Astra Credit Company and part of the Data Scientist cohort in Coding Camp 2026 (DBS Foundation).
+Final-year Statistics student at Universitas Brawijaya, working in data analytics and data science. I've spent 2026 inside Astra Group's financial services business, first in credit operations and then as a Data Scientist Intern, and on the side I'm learning data engineering.
 
-I like questions that end in a decision someone can act on: when to run a promo, which product categories carry the revenue, and how to get clean data in front of the people asking.
+I like quesations that end in a decision someone can act on: which customers to call first, when to run a promo, which product categories carry the revenue.
+
+## Experience
+
+**Data Scientist Intern · Astra Financial** · Jun–Dec 2026\
+Built SQL pipelines on Impala (Cloudera) that pulled millions of customer records from 13+ business units into one lead list for the GIIAS 2026 campaign, which converted at 3%. Developed propensity-scoring and customer segmentation models in Python on Google Cloud, so business teams knew which segments to prioritise.
+
+**Project Operations Intern · Astra Credit Companies** · Feb–May 2026\
+Monitored and reported daily leasing application flow across 21 branches. The operational guidebooks I wrote cut credit application processing from 30 minutes to under 20.
+
+**Data Science Cohort · Coding Camp 2026, powered by DBS Foundation** · Feb–Jun 2026\
+Capstone: *AI-Driven Career Pathing & Skills Gap Analyzer*, an end-to-end ML project from web scraping to a TensorFlow model and a Streamlit app.
 
 ## Featured projects
 
@@ -13,9 +24,9 @@ I like questions that end in a decision someone can act on: when to run a promo,
 
 ## Tools
 
-**Analysis:** Python (pandas, scikit-learn), SQL (PostgreSQL), R, Excel
-**Visualization:** Power BI, matplotlib, seaborn
-**Data engineering:** Databricks, dbt, GitHub Actions
+- **Analysis and modelling:** Python (pandas, NumPy, scikit-learn, TensorFlow), SQL (Impala, PostgreSQL), R, Excel
+- **Cloud and big data:** Google Cloud Platform, Cloudera, Databricks, dbt
+- **Visualization and apps:** Power BI, Looker Studio, Streamlit
 
 ## Contact
 
